@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#121c20"><title>Longmen: Market Street</title><link rel="stylesheet" href="style.css"><script defer src="catalog.js"></script><script defer src="engine.js"></script><script defer src="screens.js"></script><script defer src="game.js"></script></head>
+<body><main id="game">
+<div class="game-title"><div class="stamp">龍</div><div><h1>LONGMEN <span>MARKET STREET</span></h1><p>北京 · NEIGHBORHOOD STRATEGY · EXPANDED</p></div><button id="helpTop" aria-label="How to play">?</button></div>
+<div class="stage" id="stage">
+<canvas id="world" width="1200" height="760" aria-label="Pixel-art Beijing neighborhood and an office with interactive shop management stations"></canvas>
+<div class="sign ledger-sign"><span>WEEK <b id="week">01</b><small>/ 12</small></span><span>FUNDS <b id="cash">C 2,200</b></span><span>MARKET <b id="share">25%</b></span><span>GOODWILL <b id="trust">50</b></span></div>
+<div class="streetSign"><span>市场街</span> MARKET STREET <b>●</b> <span id="weather">EVENING</span></div>
+<button class="hotspot rival" data-view="rivals" style="--x:10%;--y:7%;--w:78%;--h:25%"><span class="plate"><i>▥</i> DISTRICT MAP <small>Rivals &amp; market share</small></span></button>
+<button class="hotspot" data-view="deals" style="--x:9.3%;--y:39%;--w:24.5%;--h:29%"><span class="plate"><i>☎</i> SUPPLIER DESK <small>Negotiate contracts</small></span><b id="dealBadge" class="tag">3 deals</b></button>
+<button class="hotspot" data-view="forecast" style="--x:36%;--y:38%;--w:27%;--h:30%"><span class="plate"><i>▤</i> FORECAST BOARD <small>Project demand</small></span><b id="forecastBadge" class="tag">New report</b></button>
+<button class="hotspot" data-view="stock" style="--x:69%;--y:39%;--w:23%;--h:31%"><span class="plate"><i>▦</i> STOCKROOM <small>Orders &amp; pricing</small></span><b id="stockBadge" class="tag">0 / 300</b></button>
+<button class="hotspot" data-view="marketing" style="--x:9%;--y:72%;--w:24%;--h:20%"><span class="plate"><i>✦</i> SHOP NOTICEBOARD <small>Marketing &amp; goodwill</small></span></button>
+<button class="hotspot" data-view="ledger" style="--x:36%;--y:72%;--w:25%;--h:20%"><span class="plate"><i>▧</i> LEDGER <small>Results &amp; history</small></span><b id="profitBadge" class="tag">C 0</b></button>
+<button class="hotspot go" data-view="run" style="--x:69%;--y:73%;--w:23%;--h:19%"><span class="plate"><i>▶</i> RUN WEEK <small>Open for business</small></span></button>
+<div class="ticker"><span class="lamp"></span><span id="ticker">Your first week at Longmen. Check the forecast before placing orders.</span></div>
+<div class="overlay" id="overlay" hidden><section class="panel" id="panel" role="dialog" aria-modal="true" aria-labelledby="panelTitle"></section></div>
+</div>
+<div class="bottom"><span>Click objects in the shop to manage your week. <b>1</b> contracts · <b>2</b> forecast · <b>3</b> stock · <b>4</b> marketing · <b>5</b> rivals · <b>Space</b> run</span><button id="reset">New game</button></div>
+</main></body></html>
